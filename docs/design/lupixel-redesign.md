@@ -1,34 +1,41 @@
-# Lupixel website — cinematic 3D redesign
+# Lupixel website — full visual redesign
 
 ## Direction
 
-**Human potential, amplified by technology.** This version replaces the rejected flat editorial look with a cinematic dimensional environment: deep navy, raised structural surfaces, a warm amber key light and a cool blue rim light.
+**Make technology make sense.** The website is built around a warmer, more human, more recognisable identity. It should feel like a thoughtful technology studio rather than a generic dark AI startup template.
 
-## Reference palette
+## Original palette
 
-The site uses the exact named `night-amber` palette from [Charles' 3D explainer toolkit](https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-3d-explainers):
-- Backgrounds: `#0d1626`, `#04060b`, `#0a1322`
-- Structural darks: `#111a28`, `#122132`, `#152539`, `#1b2a44`
-- Warm key / action: `#ffb43c`; core highlight: `#eed5b1`
-- Cool secondary / rim: `#5aa8ff`, `#6fa8ff`
-- Haze: `#7f8fb2`
+- Warm porcelain: `#f6f2e9`
+- Soft paper: `#eee8dd`
+- Clean surface: `#fffdf8`
+- Deep aubergine ink: `#211a31`
+- Raised dark: `#302545`
+- Electric violet: `#7057f5`
+- Deeper violet: `#5038cf`
+- Acid lime: `#d6f36a`
+- Soft lilac: `#ded8ff`
+- Warm coral: `#ff7963`
 
-Amber is the single warm action accent; blue is reserved for rim light, depth and secondary cues.
+The palette is original to this redesign. Porcelain and aubergine create a calm, legible foundation; violet represents invention and technology; lime and coral are used sparingly for energy and emphasis.
+
+## Typography and layout
+
+Space Grotesk supplies expressive, close-set display typography. DM Sans carries readable body copy. DM Mono is reserved for labels, indices and interface metadata. The page uses asymmetrical editorial layouts, a compact navigation, bold typographic hierarchy, tactile card edges and distinct section backgrounds.
 
 ## Signature 3D moment
 
-The hero is a real-time Three.js scene: a metallic low-poly core, amber wireframe, three orbital rings, satellite nodes, sparse star field and contrasting warm/cool light sources. The object responds to pointer position and page scroll.
+The hero uses a lightweight Three.js scene: a faceted violet glass core, a lime wireframe, three orbital rings, satellite nodes and restrained warm/cool lighting. Pointer position and document scroll subtly influence orientation. A CSS illustration remains visible when WebGL or the CDN is unavailable.
 
-## Motion
+## Motion and performance
 
-- Scroll progress maps document progress to a top-line scale.
-- Sections and content groups reveal once as they enter the viewport.
-- Pillar and project surfaces use pointer-driven perspective tilt on fine pointers.
-- Hero orientation and camera position respond to pointer and scroll.
-- Rendering pauses when the 3D scene is off-screen or the document is hidden.
-- Device pixel ratio is capped at 1.35 and geometry is deliberately low-poly.
-- Reduced-motion preference disables the animated scene and scroll reveals.
-- CSS fallback art remains if WebGL or the Three.js CDN is unavailable.
+- Top progress line tracks document scroll.
+- Content groups reveal once as they enter the viewport.
+- Project illustrations tilt slightly on pointer movement for fine-pointer devices.
+- Hero orientation responds to pointer and scroll.
+- Rendering pauses when the hero is off-screen or the document is hidden.
+- Device pixel ratio is capped at 1.25 and the render loop is limited to roughly 30 fps.
+- Reduced-motion preference keeps content visible and disables the animated scene.
 
 ## Content architecture
 
@@ -36,19 +43,16 @@ Hero; brand rationale; four directions; business process; AI mentor direction; t
 
 ## Honesty constraints
 
-Product directions are not presented as launched products. No customer counts, revenue, testimonials or performance claims are invented. Portfolio artwork is illustrative, not product screenshots. No contact email is fabricated.
+Product directions are not presented as launched products. No customer counts, revenue, testimonials or performance claims are invented. Portfolio artwork is illustrative, not screenshots. No contact email is fabricated.
 
-## Verification
+## Verification status
 
-Source checks: JavaScript syntax, unique IDs, in-page anchor targets, external link safety, reduced-motion handling, fallback art and render-loop pause conditions.
+The source was checked for:
+- JavaScript syntax and balanced HTML structure.
+- Unique IDs and valid in-page anchor targets.
+- Responsive navigation hooks and reduced-motion fallback.
+- 3D CDN fallback, render-loop pause conditions and performance cap.
+- Existing project URLs and external-link safety attributes.
 
-Still open until browser-tested:
-- Render at 360, 390, 768, 1024, 1280, 1440 and 1920+ px.
-- Confirm Three.js CDN load, WebGL startup, resize and scroll-driven orientation in real browsers.
-- Inspect frame pacing on older integrated graphics and a mid-range phone.
-- Test mobile navigation and keyboard interactions.
-- Verify project links and deployed social preview.
+A real browser/device visual pass is still required to verify actual rendering and performance at multiple viewport sizes. Do not treat source checks as proof that the deployed website has been visually tested.
 
-## Reference
-
-[Charles' skills repository](https://github.com/LemonFace0309/charles-skills), especially `charles-3d-explainers` (`night-amber`), `charles-design-principles`, `charles-color-analysis`, `charles-ux-animation` and `charles-polish`. The site implementation is original; the named palette and design principles are attributed above.
