@@ -1,35 +1,39 @@
-# Lupixel — cinematic 3D brand experience
+# Lupixel — technology with understanding
 
-A responsive static website using HTML, CSS and JavaScript. The hero loads a lightweight Three.js scene from jsDelivr, with CSS fallback art if WebGL or the CDN is unavailable.
+A responsive, single-page brand website built with HTML, CSS and JavaScript. The design pairs an editorial, warm-paper layout with a lightweight Three.js hero scene and subtle scroll-driven motion.
 
 ## Run locally
 
-Open `index.html` or serve the repository root with any static file server. The 3D hero requires WebGL and network access to load Three.js.
+Open `index.html` or serve the repository root with any static file server. The 3D hero loads Three.js from jsDelivr and requires network access plus WebGL. If the library or WebGL is unavailable, the CSS illustration remains visible.
 
-## Deploy to Vercel
+## Deploy
 
-1. Import this GitHub repository into Vercel.
-2. Choose **Other** as the framework preset.
-3. Leave the build command and output directory empty.
-4. Deploy. Vercel serves `index.html` from the repository root.
+Import this GitHub repository into a static hosting provider such as Vercel. Use the **Other** framework preset and serve the repository root; there is no build step.
 
-## Brand and colour
+## Visual identity
 
-The site uses the `night-amber` palette documented in [Charles' 3D explainer toolkit](https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-3d-explainers):
-- Night navy: `#0d1626`, `#04060b`, `#0a1322`
-- Raised structure: `#111a28`, `#122132`, `#152539`, `#1b2a44`
-- Warm key light / action: `#ffb43c`; warm core: `#eed5b1`
-- Cool secondary / rim: `#5aa8ff`, `#6fa8ff`
-- Atmospheric haze: `#7f8fb2`
+The original palette is built around a warm, human editorial base and a vivid digital accent:
+- Warm porcelain: `#f6f2e9`; soft paper: `#eee8dd`; clean surface: `#fffdf8`
+- Deep aubergine ink: `#211a31`; raised dark: `#302545`
+- Electric violet: `#7057f5`; deeper violet: `#5038cf`
+- Acid lime: `#d6f36a`; soft lilac: `#ded8ff`; warm coral: `#ff7963`
 
-The hero is a low-poly metallic core with amber and blue orbital rings, satellite nodes and two contrasting light sources. Pointer and scroll position influence the 3D orientation. Sections reveal as they enter view; project and pillar surfaces use restrained perspective tilt. The renderer caps pixel ratio and pauses while off-screen. Reduced-motion preferences disable scroll reveals and the animated 3D scene.
+The palette is intentionally not a generic black-and-neon AI aesthetic. Porcelain and aubergine provide a grounded editorial base; violet signals invention; lime and coral provide small, purposeful moments of energy.
+
+## Motion and performance
+
+- A real-time Three.js hero: faceted violet glass core, lime and coral orbital rings, satellite nodes and soft lighting.
+- Pointer position and page scroll subtly influence the 3D object.
+- Scroll reveals run once when content enters the viewport.
+- Project artwork responds to pointer tilt on fine-pointer devices.
+- The renderer pauses when the hero is off-screen or the document is hidden.
+- Pixel ratio is capped at 1.25 and the render loop is limited to roughly 30 fps.
+- Reduced-motion preferences disable animated motion and keep the CSS fallback visible.
 
 ## Content
 
-Four directions: young minds, small businesses, technology access and original products. Portfolio statuses are explicit; no customers, testimonials, metrics or outcomes are invented. Project artwork is illustrative, not screenshots.
+The site presents four directions: young minds, small businesses, technology access and original products. Portfolio statuses are explicit. Product directions are not presented as launched products; project artwork is illustrative, not screenshots. No unverified customer metrics, testimonials or outcomes are claimed.
 
-## Design references
+## Design record
 
-The named palette and 3D lighting direction come from Charles' `night-amber` look in [charles-3d-explainers](https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-3d-explainers). Layout, colour, motion and polish guidance is informed by the same skills repository. The implementation is original.
-
-See [the design record](docs/design/lupixel-redesign.md).
+See [the redesign record](docs/design/lupixel-redesign.md).
