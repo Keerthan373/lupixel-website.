@@ -11,7 +11,7 @@
 - Clean surface: `#fffdf8`
 - Deep aubergine ink: `#211a31`
 - Raised dark: `#302545`
-- Electric violet: `#7057f5`
+- Electric violet: `#6248e8`
 - Deeper violet: `#5038cf`
 - Acid lime: `#d6f36a`
 - Soft lilac: `#ded8ff`
