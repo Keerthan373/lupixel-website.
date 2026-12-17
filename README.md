@@ -15,7 +15,7 @@ Import this GitHub repository into a static hosting provider such as Vercel. Use
 The original palette is built around a warm, human editorial base and a vivid digital accent:
 - Warm porcelain: `#f6f2e9`; soft paper: `#eee8dd`; clean surface: `#fffdf8`
 - Deep aubergine ink: `#211a31`; raised dark: `#302545`
-- Electric violet: `#7057f5`; deeper violet: `#5038cf`
+- Electric violet: `#6248e8`; deeper violet: `#5038cf`
 - Acid lime: `#d6f36a`; soft lilac: `#ded8ff`; warm coral: `#ff7963`
 
 The palette is intentionally not a generic black-and-neon AI aesthetic. Porcelain and aubergine provide a grounded editorial base; violet signals invention; lime and coral provide small, purposeful moments of energy.
