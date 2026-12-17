@@ -1,10 +1,10 @@
-# Lupixel — brand website
+# Lupixel — cinematic 3D brand experience
 
-A responsive, framework-free brand website for Lupixel, built with HTML, CSS and JavaScript. It can be deployed as a static site without a build step.
+A responsive static website using HTML, CSS and JavaScript. The hero loads a lightweight Three.js scene from jsDelivr, with CSS fallback art if WebGL or the CDN is unavailable.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the repository root with any static file server.
+Open `index.html` or serve the repository root with any static file server. The 3D hero requires WebGL and network access to load Three.js.
 
 ## Deploy to Vercel
 
@@ -13,33 +13,23 @@ Open `index.html` in a browser, or serve the repository root with any static fil
 3. Leave the build command and output directory empty.
 4. Deploy. Vercel serves `index.html` from the repository root.
 
-## Brand direction
+## Brand and colour
 
-**Concept:** a working field note from a human-first technology studio.
+The site uses the `night-amber` palette documented in [Charles' 3D explainer toolkit](https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-3d-explainers):
+- Night navy: `#0d1626`, `#04060b`, `#0a1322`
+- Raised structure: `#111a28`, `#122132`, `#152539`, `#1b2a44`
+- Warm key light / action: `#ffb43c`; warm core: `#eed5b1`
+- Cool secondary / rim: `#5aa8ff`, `#6fa8ff`
+- Atmospheric haze: `#7f8fb2`
 
-Lupixel starts with people and the problem in front of them. The site uses an editorial, bright workshop language rather than a generic AI/SaaS template: warm paper, deep blue ink, cobalt as the primary action colour, and restrained orange/lime accents. Space Grotesk gives the display type its character; DM Sans carries reading and interface text.
-
-The signature visual is a practical field note: three questions — people, problem, purpose — followed by a clear path from listening to learning. It communicates the way Lupixel works rather than decorating the page with an abstract tech illustration.
+The hero is a low-poly metallic core with amber and blue orbital rings, satellite nodes and two contrasting light sources. Pointer and scroll position influence the 3D orientation. Sections reveal as they enter view; project and pillar surfaces use restrained perspective tilt. The renderer caps pixel ratio and pauses while off-screen. Reduced-motion preferences disable scroll reveals and the animated 3D scene.
 
 ## Content
 
-- Young minds — an honest AI mentor direction that challenges weak reasoning without taking away agency.
-- Small businesses — understand operations and customer experience before choosing websites, software, AI or automation.
-- Technology access — plain explanations, practical learning and honest trade-offs.
-- Original products — research and prototypes around problems worth solving.
-
-The portfolio distinguishes a live website, a product demo, an exploration and a concept. It does not invent customers, testimonials, metrics or outcomes. Project artwork is illustrative, not represented as product screenshots.
+Four directions: young minds, small businesses, technology access and original products. Portfolio statuses are explicit; no customers, testimonials, metrics or outcomes are invented. Project artwork is illustrative, not screenshots.
 
 ## Design references
 
-The design process was informed by [LemonFace0309/charles-skills](https://github.com/LemonFace0309/charles-skills), particularly its guidance on content-first hierarchy, one coherent visual language, deliberate typography and colour, subtraction, meaningful motion, accessibility floors and verification. The implementation is original; it does not copy the reference repository's code or assets.
+The named palette and 3D lighting direction come from Charles' `night-amber` look in [charles-3d-explainers](https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-3d-explainers). Layout, colour, motion and polish guidance is informed by the same skills repository. The implementation is original.
 
-See [the design record](docs/design/lupixel-redesign.md) for the chosen direction, system, decisions and remaining verification limits.
-
-## Before public launch
-
-- Add a preferred business email or contact channel when one is ready.
-- Confirm that each public project link is the intended destination.
-- Replace concept/experiment labels only when the work genuinely reaches that stage.
-- Add real project captures only when they are available and approved.
-- Test the deployed page in a real browser at phone, tablet and desktop widths.
+See [the design record](docs/design/lupixel-redesign.md).
