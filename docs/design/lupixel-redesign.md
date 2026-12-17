@@ -1,86 +1,54 @@
-# Lupixel website redesign
-
-## Verdict
-
-**Approve with changes — implementation uploaded; browser verification remains open.**
-
-The site has been rebuilt around the Charles design guidance. Source-level checks are included below. It has not yet been inspected in a real browser or deployed, so this is not a claim of final visual sign-off.
+# Lupixel website — cinematic 3D redesign
 
 ## Direction
 
-**Product:** Lupixel helps people and small businesses understand technology and use it where it solves a real problem.
+**Human potential, amplified by technology.** This version replaces the rejected flat editorial look with a cinematic dimensional environment: deep navy, raised structural surfaces, a warm amber key light and a cool blue rim light.
 
-**Character:** direct, curious, practical.
+## Reference palette
 
-**World:** a working field notebook in a bright, human technology studio.
+The site uses the exact named `night-amber` palette from [Charles' 3D explainer toolkit](https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-3d-explainers):
+- Backgrounds: `#0d1626`, `#04060b`, `#0a1322`
+- Structural darks: `#111a28`, `#122132`, `#152539`, `#1b2a44`
+- Warm key / action: `#ffb43c`; core highlight: `#eed5b1`
+- Cool secondary / rim: `#5aa8ff`, `#6fa8ff`
+- Haze: `#7f8fb2`
 
-**Moment:** the hero's field note — three diagnostic questions (people, problem, purpose) before choosing a tool.
+Amber is the single warm action accent; blue is reserved for rim light, depth and secondary cues.
 
-**Signature:** the small field-note language and the path from Listen → Understand → Build → Learn.
+## Signature 3D moment
 
-**Concept:** technology should make more sense before it is asked to do more.
+The hero is a real-time Three.js scene: a metallic low-poly core, amber wireframe, three orbital rings, satellite nodes, sparse star field and contrasting warm/cool light sources. The object responds to pointer position and page scroll.
 
-### Directions considered
+## Motion
 
-1. **Dark technical console:** rejected because it makes Lupixel look like a narrow infrastructure/security product.
-2. **Bright generic AI landing page:** rejected because a gradient hero, feature-card grid and decorative orb say nothing about Lupixel's actual point of view.
-3. **Editorial working field note:** chosen. The hero visual is a miniature working artefact that communicates the method. The rest of the page carries that same practical, annotated editorial language.
+- Scroll progress maps document progress to a top-line scale.
+- Sections and content groups reveal once as they enter the viewport.
+- Pillar and project surfaces use pointer-driven perspective tilt on fine pointers.
+- Hero orientation and camera position respond to pointer and scroll.
+- Rendering pauses when the 3D scene is off-screen or the document is hidden.
+- Device pixel ratio is capped at 1.35 and geometry is deliberately low-poly.
+- Reduced-motion preference disables the animated scene and scroll reveals.
+- CSS fallback art remains if WebGL or the Three.js CDN is unavailable.
 
-The alternatives were evaluated as design directions; a separate rendered side-by-side prototype comparison has not been produced.
+## Content architecture
 
-## System
-
-- Paper: `#f6f3eb`; secondary paper: `#eae6da`; white surface: `#fffdf7`.
-- Ink: `#17233f`; muted copy: `#58647b`; quiet metadata: `#788196`.
-- Primary action: `#2948e8`; darker interaction state: `#1d35b7`.
-- Accent colours: orange `#ed6548` and lime `#d8ed86`, used selectively.
-- Type: Space Grotesk for display; DM Sans for body, navigation and labels.
-- Layout: one shared content width and gutter system; asymmetric editorial sections; rows for the four directions; two-column project layout; mobile recomposition rather than scaled desktop.
-- Surface rule: one depth cue per surface. Borders or a shadow, not a stack of effects.
-- Motion: no scroll-triggered entrance animation and no ambient motion that delays reading. Hover adds feedback only on fine pointers. Reduced-motion preference is respected.
-- Interaction: real anchors for navigation, an accessible mobile menu button, Escape-to-close and visible keyboard focus.
-
-## What changed
-
-- Rewrote the page copy to remove repeated explanations and make the brand's point of view more concrete.
-- Replaced the abstract hero composition with a field-note artefact that explains Lupixel's problem-first method.
-- Simplified the type system and restrained the palette to one primary action colour plus two purposeful accents.
-- Removed scroll reveal and marquee motion that added activity without explaining a state change.
-- Reworked the navigation, business process, young-minds concept, technology-access section, portfolio and product lab around the same system.
-- Kept project statuses explicit and retained only the existing verified destinations.
-- Added responsive layouts, a skip link, keyboard focus treatment, touch-sized mobile navigation and reduced-motion handling.
-
-## Principle decisions
-
-- **Content before layout:** real Lupixel pillars and project statuses shape the sections.
-- **One primary action:** the hero has one filled action and one quieter text link.
-- **One style language:** one display face, one reading face, one spacing/gutter system and consistent surface treatment.
-- **Subtract before adding:** removed repeated copy and decorative motion rather than filling every section with cards.
-- **Motion carries meaning:** navigation state changes; no automatic page-load or scroll entrances.
-- **Every state:** mobile navigation supports open, close, link selection and Escape.
+Hero; brand rationale; four directions; business process; AI mentor direction; technology access; selected work; product lab; operating principles; contact.
 
 ## Honesty constraints
 
-- Product directions are not presented as launched products.
-- No customer counts, revenue, conversion improvements, testimonials or outcomes are invented.
-- Portfolio artwork is illustrative, not a product screenshot.
-- No contact email is fabricated; the CTA points to the founder's GitHub profile until a preferred channel is supplied.
+Product directions are not presented as launched products. No customer counts, revenue, testimonials or performance claims are invented. Portfolio artwork is illustrative, not product screenshots. No contact email is fabricated.
 
 ## Verification
 
-Source checks performed after the rewrite:
-- JavaScript syntax parsed.
-- IDs and in-page navigation targets checked for duplicates/missing targets.
-- External links using new tabs checked for `rel="noopener noreferrer"`.
-- Responsive breakpoints, visible focus styles, skip navigation and reduced-motion rules checked in source.
+Source checks: JavaScript syntax, unique IDs, in-page anchor targets, external link safety, reduced-motion handling, fallback art and render-loop pause conditions.
 
-Still open:
-- Render and inspect at 360, 390, 768, 1024, 1280, 1440 and 1920+ px.
-- Inspect mobile menu and keyboard interaction in a real browser.
-- Check computed contrast on rendered surfaces and test external project links.
-- Capture and inspect screenshots; no browser-frame or frame-by-frame motion review has been completed.
-- Add a social preview image once a final visual asset is available.
+Still open until browser-tested:
+- Render at 360, 390, 768, 1024, 1280, 1440 and 1920+ px.
+- Confirm Three.js CDN load, WebGL startup, resize and scroll-driven orientation in real browsers.
+- Inspect frame pacing on older integrated graphics and a mid-range phone.
+- Test mobile navigation and keyboard interactions.
+- Verify project links and deployed social preview.
 
 ## Reference
 
-Design guidance informed by [Charles' skills](https://github.com/LemonFace0309/charles-skills), especially `charles-design-principles`, `charles-unreasonable-craft`, `charles-polish`, `charles-color-analysis` and `charles-ux-animation`. This is an original implementation, not a copy of the repository's code or assets.
+[Charles' skills repository](https://github.com/LemonFace0309/charles-skills), especially `charles-3d-explainers` (`night-amber`), `charles-design-principles`, `charles-color-analysis`, `charles-ux-animation` and `charles-polish`. The site implementation is original; the named palette and design principles are attributed above.
